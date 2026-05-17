@@ -1,0 +1,367 @@
+[
+  {
+    "id": "77media-usa-safesport",
+    "slug": "77media-usa-safesport",
+    "title": "77Media x USA SafeSport",
+    "category": "Campaign Design",
+    "summary": "Digital campaign, education, and motion-led visuals created for USA SafeSport communication touchpoints.",
+    "description": "A multi-format body of work combining interface imagery, training collateral, motion assets, and campaign graphics for the USA SafeSport initiative. The folder includes a mix of animated moments, educational layouts, and branded presentation pieces used to communicate athlete safety and performance topics clearly.",
+    "client": "USA SafeSport",
+    "designer": "77Media / Coza Creative",
+    "location": "United States",
+    "services": [
+      "Campaign Design",
+      "Motion Graphics",
+      "Digital Content Design"
+    ],
+    "tags": [
+      "campaign",
+      "education",
+      "motion",
+      "sports"
+    ],
+    "featured": true,
+    "showOnHome": true,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 10
+  },
+  {
+    "id": "amtab",
+    "slug": "amtab",
+    "title": "AMTAB",
+    "category": "Product Marketing",
+    "summary": "Product-focused web, print, photography, and merchandising visuals for a school furniture brand.",
+    "description": "This project groups together a broad AMTAB marketing system that includes product photography, web merchandising imagery, price-list graphics, flyer mockups, and product presentation assets. The collection reflects a practical, sales-oriented design approach across both digital and print touchpoints.",
+    "client": "AMTAB",
+    "designer": "Coza Creative",
+    "location": "United States",
+    "services": [
+      "Product Marketing",
+      "Art Direction",
+      "Photography Retouching",
+      "Print Design"
+    ],
+    "tags": [
+      "product",
+      "marketing",
+      "print",
+      "web"
+    ],
+    "featured": true,
+    "showOnHome": true,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 20
+  },
+  {
+    "id": "iupui",
+    "slug": "iupui",
+    "title": "IUPUI",
+    "category": "UX & Wayfinding",
+    "summary": "Wayfinding, student experience, and campus communication work developed for IUPUI environments.",
+    "description": "A university-focused portfolio set centered on wayfinding and student experience design. The assets include approval documents, interface comparisons, display concepts, and campus-oriented visuals that show how information design can improve navigation and support services.",
+    "client": "IUPUI",
+    "designer": "Coza Creative",
+    "location": "Indianapolis, Indiana",
+    "services": [
+      "UX Design",
+      "Wayfinding Design",
+      "Information Architecture"
+    ],
+    "tags": [
+      "ux",
+      "wayfinding",
+      "education",
+      "systems"
+    ],
+    "featured": true,
+    "showOnHome": true,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 30
+  },
+  {
+    "id": "soco-harm-reduction-association",
+    "slug": "soco-harm-reduction-association",
+    "title": "SOCO Harm Reduction Association",
+    "category": "Community Outreach",
+    "summary": "A large community-focused archive of outreach graphics, social assets, event coverage, and education materials.",
+    "description": "This body of work documents an evolving visual system for harm-reduction outreach, blending social media graphics, meeting backgrounds, campaign posts, event photography, and awareness materials. It functions as a robust example of values-driven communication design in support of community health work.",
+    "client": "SOCO Harm Reduction Association",
+    "designer": "Coza Creative",
+    "location": "Southern Colorado",
+    "services": [
+      "Community Campaign Design",
+      "Social Media Design",
+      "Event Documentation"
+    ],
+    "tags": [
+      "nonprofit",
+      "community",
+      "social",
+      "outreach"
+    ],
+    "featured": true,
+    "showOnHome": true,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 40
+  },
+  {
+    "id": "sunstone-inclusivity-network",
+    "slug": "sunstone-inclusivity-network",
+    "title": "Sunstone Inclusivity Network",
+    "category": "Community Brand",
+    "summary": "Inclusive community storytelling through digital graphics, social imagery, and event-based visuals.",
+    "description": "A community-centered project featuring event photography, mobile previews, and social-ready brand imagery created for the Sunstone Inclusivity Network. The work highlights accessibility, participation, and warm visual storytelling across both campaigns and documentation.",
+    "client": "Sunstone Inclusivity Network",
+    "designer": "Coza Creative",
+    "location": "Southern Colorado",
+    "services": [
+      "Brand Design",
+      "Community Storytelling",
+      "Social Campaign Assets"
+    ],
+    "tags": [
+      "community",
+      "brand",
+      "social",
+      "events"
+    ],
+    "featured": true,
+    "showOnHome": true,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 50
+  },
+  {
+    "id": "synergy",
+    "slug": "synergy",
+    "title": "Synergy",
+    "category": "Healthcare Marketing",
+    "summary": "Flyers, postcards, email graphics, and promotional collateral for a healthcare and business network.",
+    "description": "A practical marketing set for Synergy spanning postcards, flyers, event promotion, and email-ready campaign graphics. The collection emphasizes clarity, service promotion, and approachable branding for healthcare-adjacent audiences.",
+    "client": "Synergy",
+    "designer": "Coza Creative",
+    "location": "Colorado",
+    "services": [
+      "Marketing Design",
+      "Email Graphics",
+      "Print Collateral"
+    ],
+    "tags": [
+      "healthcare",
+      "marketing",
+      "email",
+      "print"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 60
+  },
+  {
+    "id": "blackcat-bazzar",
+    "slug": "blackcat-bazzar",
+    "title": "Blackcat Bazzar",
+    "category": "Brand & Merch",
+    "summary": "Brand visuals, merchandise mockups, posters, and social imagery for an independent lifestyle label.",
+    "description": "This collection brings together apparel mockups, poster concepts, logo applications, and social media imagery for Blackcat Bazzar. The work leans into a bold, countercultural tone while balancing brand recognition with merchandise-driven visuals.",
+    "client": "Blackcat Bazzar",
+    "designer": "Coza Creative",
+    "location": "United States",
+    "services": [
+      "Brand Identity",
+      "Merch Design",
+      "Social Graphics"
+    ],
+    "tags": [
+      "brand",
+      "merch",
+      "poster",
+      "social"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": false,
+    "sortOrder": 70
+  },
+  {
+    "id": "rainbow-muerte-brand",
+    "slug": "rainbow-muerte-brand",
+    "title": "Rainbow Muerte Brand",
+    "category": "Brand Photography",
+    "summary": "A colorful brand set mixing product photography, campaign imagery, and visual identity moments.",
+    "description": "Rainbow Muerte Brand is presented as a visually rich archive of product imagery, styled photography, and branded assets. The set captures tactile brand expression through close-up details, bold color, and image-led storytelling.",
+    "client": "Rainbow Muerte",
+    "designer": "Coza Creative",
+    "location": "United States",
+    "services": [
+      "Creative Direction",
+      "Brand Photography",
+      "Content Styling"
+    ],
+    "tags": [
+      "brand",
+      "photography",
+      "product",
+      "campaign"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": false,
+    "sortOrder": 80
+  },
+  {
+    "id": "haus-muerte",
+    "slug": "haus-muerte",
+    "title": "Haus Muerte",
+    "category": "Event Promotion",
+    "summary": "Poster systems and social-first event graphics for nightlife, drag, and burlesque programming.",
+    "description": "A performance-promotion portfolio featuring Instagram-format posters, event announcements, and richly styled promotional art for Haus Muerte. The collection demonstrates high-energy campaign work built for nightlife and live-event visibility.",
+    "client": "Haus Muerte",
+    "designer": "Coza Creative",
+    "location": "Colorado",
+    "services": [
+      "Event Promotion",
+      "Poster Design",
+      "Social Campaign Design"
+    ],
+    "tags": [
+      "events",
+      "poster",
+      "social",
+      "entertainment"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 90
+  },
+  {
+    "id": "southern-colorado-fashion-show",
+    "slug": "southern-colorado-fashion-show",
+    "title": "Southern Colorado Fashion Show",
+    "category": "Event Photography",
+    "summary": "Runway and behind-the-scenes event imagery collected from the Southern Colorado Fashion Show.",
+    "description": "A documentary-style fashion event archive focused on runway moments, participants, and live-show energy. The imagery works well as a portfolio case study in event coverage and visual storytelling for fashion programming.",
+    "client": "Southern Colorado Fashion Show",
+    "designer": "Coza Creative",
+    "location": "Southern Colorado",
+    "services": [
+      "Event Photography",
+      "Visual Storytelling",
+      "Creative Documentation"
+    ],
+    "tags": [
+      "fashion",
+      "events",
+      "photography",
+      "runway"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": true,
+    "showInFooterGallery": true,
+    "showInEventSection": true,
+    "sortOrder": 100
+  },
+  {
+    "id": "brownwood",
+    "slug": "brownwood",
+    "title": "Brownwood",
+    "category": "Brand Identity",
+    "summary": "Identity explorations, logos, and print-ready mockups for locally rooted branding work.",
+    "description": "A compact but focused identity project featuring multiple logo explorations, publication-ready graphics, and mockup applications. The work shows a practical branding process across concept development and presentation.",
+    "client": "Brownwood",
+    "designer": "Coza Creative",
+    "location": "Colorado",
+    "services": [
+      "Brand Identity",
+      "Logo Design",
+      "Print Mockups"
+    ],
+    "tags": [
+      "identity",
+      "logo",
+      "branding",
+      "print"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": false,
+    "showInFooterGallery": false,
+    "showInEventSection": false,
+    "sortOrder": 110
+  },
+  {
+    "id": "freelance-projects",
+    "slug": "freelance-projects",
+    "title": "Freelance Projects",
+    "category": "Mixed Client Work",
+    "summary": "A sampler of freelance design work spanning menus, signage, brand collateral, and promotions.",
+    "description": "This folder captures a broad mix of independent client work, including signage, business cards, food branding, promotional layouts, and environmental graphics. It serves as a flexible overview of day-to-day freelance problem solving across formats.",
+    "client": "Multiple Clients",
+    "designer": "Coza Creative",
+    "location": "United States",
+    "services": [
+      "Graphic Design",
+      "Brand Collateral",
+      "Environmental Graphics"
+    ],
+    "tags": [
+      "freelance",
+      "branding",
+      "signage",
+      "print"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": false,
+    "showInFooterGallery": false,
+    "showInEventSection": false,
+    "sortOrder": 120
+  },
+  {
+    "id": "illustrations",
+    "slug": "illustrations",
+    "title": "Illustrations",
+    "category": "Illustration",
+    "summary": "A personal illustration archive featuring character work, apparel graphics, and seasonal art.",
+    "description": "A long-running illustration collection that gathers character pieces, apparel graphics, playful experiments, and social-ready art. The set rounds out the portfolio with personal work that highlights style, color, and illustration craft.",
+    "client": "Personal Work",
+    "designer": "Coza Creative",
+    "location": "Remote",
+    "services": [
+      "Illustration",
+      "Character Design",
+      "Apparel Graphics"
+    ],
+    "tags": [
+      "illustration",
+      "personal",
+      "apparel",
+      "art"
+    ],
+    "featured": false,
+    "showOnHome": false,
+    "showInHeaderGallery": false,
+    "showInFooterGallery": false,
+    "showInEventSection": false,
+    "sortOrder": 130
+  }
+]

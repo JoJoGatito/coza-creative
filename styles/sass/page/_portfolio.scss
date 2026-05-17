@@ -1,0 +1,399 @@
+/* =======================
+9.0 porfolio-page
+ ========================*/
+
+/* 3.2 porfolio-page */
+
+.porfolio-page {
+
+	.portfolio-filters {
+		max-width: 856px;
+		border-radius: 10px;
+		border: 1px solid rgba(0, 0, 0, 0.10);
+		margin: 0 auto;
+		margin-bottom: 60px;
+
+		ul {
+			display: flex;
+			justify-content: center;
+			flex-wrap: wrap;
+
+			li {
+				button {
+					padding: 10px 20px;
+					background: $theme-primary-color;
+					display: block;
+					border-radius: 10px;
+					background: transparent;
+					color: $dark-gray;
+					border: 0;
+
+					&.active {
+						background: $theme-primary-color;
+						color: $white;
+					}
+				}
+
+				margin: 10px;
+			}
+		}
+	}
+
+	.project-section-s2 {
+		.project-text h2 a {
+			color: $dark-gray;
+
+			&:hover {
+				color: $theme-primary-color;
+			}
+		}
+	}
+
+	.project-section-s3,
+	.project-section-s4 {
+		@include media-query(991px) {
+			padding-top: 90px;
+		}
+		@include media-query(767px) {
+			padding-top: 70px;
+		}
+	}
+
+	.portfolio-bento-section {
+		padding-top: 120px;
+
+		@include media-query(991px) {
+			padding-top: 90px;
+		}
+
+		@include media-query(767px) {
+			padding-top: 70px;
+		}
+	}
+
+	.portfolio-bento-grid {
+		display: grid;
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+		gap: 28px;
+		grid-auto-flow: dense;
+
+		@include media-query(1199px) {
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+		}
+
+		@include media-query(991px) {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		@include media-query(767px) {
+			grid-template-columns: 1fr;
+			gap: 20px;
+		}
+	}
+
+	.portfolio-bento-card {
+		grid-column: span 2;
+		grid-row: span var(--row-span, 1);
+		border-radius: 20px;
+		overflow: hidden;
+		background: #111111;
+		box-shadow: 0 25px 80px rgba(0, 0, 0, 0.08);
+		min-width: 0;
+
+		&--wide {
+			grid-column: span 3;
+		}
+
+		@include media-query(991px) {
+			grid-column: span 1;
+			grid-row: span 1;
+
+			&--wide {
+				grid-column: span 2;
+			}
+		}
+
+		@include media-query(1199px) {
+			grid-column: span 2;
+
+			&--wide {
+				grid-column: span 4;
+			}
+		}
+
+		@include media-query(767px) {
+			grid-column: span 1;
+
+			&--wide {
+				grid-column: span 1;
+			}
+		}
+
+		&__link {
+			display: block;
+			height: 100%;
+			color: $white;
+			position: relative;
+
+			&:hover {
+				color: $white;
+			}
+		}
+
+		&__media {
+			position: relative;
+			height: 100%;
+			min-height: 340px;
+
+			img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+		}
+
+		&__content {
+			position: absolute;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			padding: 26px;
+			background: linear-gradient(180deg, rgba(17, 17, 17, 0) 0%, rgba(17, 17, 17, 0.92) 100%);
+			min-width: 0;
+
+			@include media-query(767px) {
+				padding: 22px;
+			}
+
+			h3 {
+				font-size: clamp(28px, 2.3vw, 34px);
+				line-height: 1.05;
+				color: $white;
+				margin-bottom: 12px;
+				display: -webkit-box;
+				-webkit-box-orient: vertical;
+				-webkit-line-clamp: 2;
+				overflow: hidden;
+
+				@include media-query(767px) {
+					font-size: 28px;
+				}
+			}
+
+			p {
+				color: rgba($white, .8);
+				margin-bottom: 0;
+				line-height: 1.55;
+				max-width: 34ch;
+				display: -webkit-box;
+				-webkit-box-orient: vertical;
+				-webkit-line-clamp: 4;
+				overflow: hidden;
+			}
+		}
+
+		&__eyebrow {
+			display: inline-block;
+			font-size: 14px;
+			letter-spacing: .08em;
+			text-transform: uppercase;
+			color: rgba($white, .75);
+			margin-bottom: 12px;
+		}
+	}
+
+}
+
+
+// porfolio-single-page
+
+.porfolio-single-page {
+	.portfolio-details-text {
+		@media(max-width:1199px) {
+			margin-top: 30px;
+		}
+		h2 {
+			font-size: 80px;
+			font-style: normal;
+			font-weight: 400;
+			line-height: normal;
+			margin-bottom: 20px;
+
+			@media(max-width:1199px) {
+				font-size: 50px;
+			}
+
+			@media(max-width:991px) {
+				font-size: 40px;
+			}
+		}
+
+		.portfolio-text-items {
+			display: flex;
+			flex-wrap: wrap;
+
+			.portfolio-text-item {
+				flex-basis: 50%;
+				margin-bottom: 30px;
+
+				h4 {
+					font-family: $base-font;
+					font-size: 18px;
+					font-style: normal;
+					font-weight: 700;
+					line-height: 29px;
+					text-transform: uppercase;
+				}
+
+				span {
+					font-size: 16px;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 29px;
+
+					@media(max-width:991px) {
+						font-size: 13px;
+					}
+				}
+
+				.social {
+					display: flex;
+
+					a {
+						font-size: 16px;
+						font-style: normal;
+						font-weight: 400;
+						line-height: 29px;
+						display: block;
+						color: $dark-gray;
+
+						&+a {
+							margin-left: 20px;
+						}
+					}
+				}
+			}
+
+		}
+
+		p {
+			margin-bottom: 0;
+			@media(max-width:1199px) {
+				font-size: 15px;
+			}
+		}
+
+		.portfolio-service-list {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 10px;
+			margin-top: 25px;
+
+			span {
+				display: inline-flex;
+				align-items: center;
+				padding: 8px 14px;
+				border-radius: 999px;
+				background: rgba($theme-primary-color, .12);
+				color: $dark-gray;
+				font-size: 14px;
+			}
+		}
+	}
+
+	.portfolio-gallery-grid {
+		margin-top: 70px;
+		display: grid;
+		grid-template-columns: repeat(12, minmax(0, 1fr));
+		gap: 24px;
+
+		@include media-query(991px) {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		@include media-query(767px) {
+			grid-template-columns: 1fr;
+		}
+
+		&__item {
+			grid-column: span 6;
+			border-radius: 20px;
+			overflow: hidden;
+			background: #f7f7f7;
+
+			&:first-child {
+				grid-column: span 12;
+			}
+
+			@include media-query(991px) {
+				grid-column: span 1;
+
+				&:first-child {
+					grid-column: span 2;
+				}
+			}
+
+			@include media-query(767px) {
+				&:first-child {
+					grid-column: span 1;
+				}
+			}
+
+			img {
+				width: 100%;
+				height: auto;
+				display: block;
+			}
+		}
+	}
+
+	.recent-project-section {
+		.project-item {
+			.project-text {
+				padding-top: 30px;
+
+				h2 {
+					font-size: 30px;
+					font-style: normal;
+					font-weight: 400;
+					line-height: normal;
+					margin-bottom: 20px;
+
+					a {
+						color: $dark-gray;
+
+						&:hover {
+							color: $theme-primary-color;
+						}
+					}
+				}
+
+				p {
+					@media(max-width:991px) {
+						font-size: 14px;
+					}
+				}
+
+				.read-more {
+					font-size: 18px;
+					font-style: normal;
+					font-weight: 400;
+					line-height: 29px;
+					text-decoration-line: underline;
+					color: $dark-gray;
+
+					&:hover {
+						color: $theme-primary-color;
+					}
+				}
+			}
+
+			.project-img {
+				img {
+					width: 100%;
+				}
+			}
+
+		}
+	}
+}

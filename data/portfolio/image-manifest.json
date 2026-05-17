@@ -1,0 +1,2294 @@
+{
+  "77media-usa-safesport": {
+    "cover": {
+      "src": "/portfolio/77media-usa-safesport/Team-Usa-Display.jpg",
+      "width": 2500,
+      "height": 1666,
+      "aspectRatio": 1.5006,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/77media-usa-safesport/BANNER-ICON-GIF.gif",
+      "width": 1080,
+      "height": 1080,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/77media-usa-safesport/1.3.png",
+        "width": 1308,
+        "height": 851,
+        "aspectRatio": 1.537,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.1.png",
+        "width": 1081,
+        "height": 930,
+        "aspectRatio": 1.1624,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.3.png",
+        "width": 806,
+        "height": 600,
+        "aspectRatio": 1.3433,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.4.png",
+        "width": 807,
+        "height": 600,
+        "aspectRatio": 1.345,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.5-scissor.png",
+        "width": 806,
+        "height": 600,
+        "aspectRatio": 1.3433,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.5-Step+Model.png",
+        "width": 806,
+        "height": 600,
+        "aspectRatio": 1.3433,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.5+cycle.png",
+        "width": 806,
+        "height": 447,
+        "aspectRatio": 1.8031,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.5+fitness+leve.png",
+        "width": 806,
+        "height": 438,
+        "aspectRatio": 1.8402,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/2.6-+OVERTRAINING.png",
+        "width": 600,
+        "height": 600,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/4.1-Binder.png",
+        "width": 800,
+        "height": 800,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/4.1-Books.png",
+        "width": 800,
+        "height": 800,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/4.1-Menu.png",
+        "width": 800,
+        "height": 800,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/04@2x.png",
+        "width": 512,
+        "height": 513,
+        "aspectRatio": 0.9981,
+        "orientation": "portrait",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/05@2x.png",
+        "width": 513,
+        "height": 513,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/Scene-1.gif",
+        "width": 1080,
+        "height": 608,
+        "aspectRatio": 1.7763,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/Scene-2-cut.gif",
+        "width": 1080,
+        "height": 608,
+        "aspectRatio": 1.7763,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/Screenshot+(9).png",
+        "width": 2500,
+        "height": 1508,
+        "aspectRatio": 1.6578,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/Screenshot+(10).png",
+        "width": 2500,
+        "height": 1509,
+        "aspectRatio": 1.6567,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/Screenshot+(11).png",
+        "width": 2500,
+        "height": 1509,
+        "aspectRatio": 1.6567,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/Screenshot+(13).png",
+        "width": 2500,
+        "height": 1505,
+        "aspectRatio": 1.6611,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/77media-usa-safesport/Screenshot+(14).png",
+        "width": 2500,
+        "height": 1511,
+        "aspectRatio": 1.6545,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      }
+    ]
+  },
+  "amtab": {
+    "cover": {
+      "src": "/portfolio/amtab/PRICE+LIST-BANNER.png",
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.7778,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/amtab/MOCK+UP+FLYERS+SHEETS.jpg",
+      "width": 2500,
+      "height": 2500,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/amtab/1_1.jpg",
+        "width": 2500,
+        "height": 1667,
+        "aspectRatio": 1.4997,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/ADVERTISEMENTS.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/AMTAB-HEADER+WEBSITE-PORT-100.jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/amtab/amtab.com+-+MSE1012+-+72dpi+-+003-OLD.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab.com+-+MSE1012+-+72dpi+-+003.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab.com+-+MSR608+-+72dpi+-+001-ADA.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab.com+-+MSR608+-+72dpi+-+001.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab.com+-+MSWT1212+-+300dpi+-+001-ADA.jpg",
+        "width": 2500,
+        "height": 1667,
+        "aspectRatio": 1.4997,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab.com+-+MSWT1212+-+300dpi+-+001.jpg",
+        "width": 2500,
+        "height": 1667,
+        "aspectRatio": 1.4997,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab(1).com+-+MSE1012+-+72dpi+-+003-OLD.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab(1).com+-+MSE1012+-+72dpi+-+003.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab(1).com+-+MSR608+-+72dpi+-+001-ADA.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab(1).com+-+MSR608+-+72dpi+-+001.jpg",
+        "width": 1800,
+        "height": 1200,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab(1).com+-+MSWT1212+-+300dpi+-+001-ADA.jpg",
+        "width": 2500,
+        "height": 1667,
+        "aspectRatio": 1.4997,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/amtab(1).com+-+MSWT1212+-+300dpi+-+001.jpg",
+        "width": 2500,
+        "height": 1667,
+        "aspectRatio": 1.4997,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0030-J.jpg",
+        "width": 2500,
+        "height": 1875,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0030-J(1).jpg",
+        "width": 2500,
+        "height": 1875,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0030-NON-EDIT.jpg",
+        "width": 2500,
+        "height": 1875,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0030-NON-EDIT(1).jpg",
+        "width": 2500,
+        "height": 1875,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0272-J.jpg",
+        "width": 1500,
+        "height": 1124,
+        "aspectRatio": 1.3345,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0272-J(1).jpg",
+        "width": 2500,
+        "height": 1874,
+        "aspectRatio": 1.334,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0272-NON+EDITED.jpg",
+        "width": 1500,
+        "height": 1124,
+        "aspectRatio": 1.3345,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/DJI_0272-NON+EDITED(1).jpg",
+        "width": 2500,
+        "height": 1874,
+        "aspectRatio": 1.334,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/NEWSPAPER+-MOCKUP-FLYER-AMTAB.jpg",
+        "width": 2500,
+        "height": 1656,
+        "aspectRatio": 1.5097,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/PROFESSIONAL+PHOTOGRAPHY+EDITS.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/PROFESSIONAL+PHOTOGRAPHY+EDITS(1).png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/PROFESSIONAL+PRODUCT+EDITS.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/PROFESSIONAL+PRODUCT+EDITS(1).png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/Screenshot+(7).png",
+        "width": 1500,
+        "height": 1019,
+        "aspectRatio": 1.472,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/amtab/Screenshot+(25).png",
+        "width": 2500,
+        "height": 844,
+        "aspectRatio": 2.9621,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/amtab/Screenshot+(27).png",
+        "width": 2500,
+        "height": 773,
+        "aspectRatio": 3.2342,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/amtab/Screenshot+(28).png",
+        "width": 2500,
+        "height": 765,
+        "aspectRatio": 3.268,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/amtab/Screenshot+(29).png",
+        "width": 2500,
+        "height": 743,
+        "aspectRatio": 3.3647,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/amtab/Screenshot+(30).png",
+        "width": 2500,
+        "height": 722,
+        "aspectRatio": 3.4626,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/amtab/SOUTHWESTERN-FLYER-MOCKUP-2.jpg",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/amtab/SOUTHWESTERN-FLYER-MOCKUP.jpg",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      }
+    ]
+  },
+  "blackcat-bazzar": {
+    "cover": {
+      "src": "/portfolio/blackcat-bazzar/cannabis-poster-mockup.png",
+      "width": 2008,
+      "height": 3000,
+      "aspectRatio": 0.6693,
+      "orientation": "portrait",
+      "ratioBucket": "portrait"
+    },
+    "thumb": {
+      "src": "/portfolio/blackcat-bazzar/logo-with-trademark-1.png",
+      "width": 1396,
+      "height": 1396,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/blackcat-bazzar/105969304_2998505946936592_6563162514865311938_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/108092464_121474779340756_5158466980536982132_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/119651585_921192001738923_6915183483738018991_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/146766672_262072382061370_3177554771628627389_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/157575379_1330649817309546_8315359885924124036_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/161456123_822231644994360_4009704781456265495_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/175506240_456752892314432_5933830285380597361_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/chiskylinelongsleevehoodie_1526x1526.jpg",
+        "width": 1526,
+        "height": 1526,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/IMG_2169_1362x1362.jpg",
+        "width": 1362,
+        "height": 1361,
+        "aspectRatio": 1.0007,
+        "orientation": "landscape",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/blackcat-bazzar/Screenshot_20200219-123751.png",
+        "width": 1342,
+        "height": 2048,
+        "aspectRatio": 0.6553,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      }
+    ]
+  },
+  "brownwood": {
+    "cover": {
+      "src": "/portfolio/brownwood/Print_Ad_Publication_5x5+ad.png",
+      "width": 1500,
+      "height": 1500,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "thumb": {
+      "src": "/portfolio/brownwood/DOD-K&B-Logo.png",
+      "width": 2001,
+      "height": 2001,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/brownwood/FF-logo+1_1.png",
+        "width": 2001,
+        "height": 2001,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/brownwood/greenlinemock-up.png",
+        "width": 2500,
+        "height": 1669,
+        "aspectRatio": 1.4979,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/brownwood/logo-greenline-1920x1920.png",
+        "width": 1920,
+        "height": 1920,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/brownwood/Screenshot+(45).png",
+        "width": 1650,
+        "height": 1559,
+        "aspectRatio": 1.0584,
+        "orientation": "landscape",
+        "ratioBucket": "square"
+      }
+    ]
+  },
+  "freelance-projects": {
+    "cover": {
+      "src": "/portfolio/freelance-projects/door_hanger_mockup_1.jpg",
+      "width": 1920,
+      "height": 1371,
+      "aspectRatio": 1.4004,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/freelance-projects/Artboard+1-100.jpg.png",
+      "width": 2500,
+      "height": 2500,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/freelance-projects/30261640_2024553197818345_8534530209666301952_o.jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/freelance-projects/bcard-mockup-lwgi-1.jpg",
+        "width": 1920,
+        "height": 1255,
+        "aspectRatio": 1.5299,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/freelance-projects/MAG-456.png",
+        "width": 2500,
+        "height": 1786,
+        "aspectRatio": 1.3998,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/freelance-projects/roasted-corn-salted-PV3BPZE.jpg",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/freelance-projects/spa-sign-bodyintozen-blur.jpg",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      }
+    ]
+  },
+  "haus-muerte": {
+    "cover": {
+      "src": "/portfolio/haus-muerte/Insta-Banner.png",
+      "width": 1921,
+      "height": 1921,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "thumb": {
+      "src": "/portfolio/haus-muerte/1080x1080_1080x1080.png",
+      "width": 2500,
+      "height": 2501,
+      "aspectRatio": 0.9996,
+      "orientation": "portrait",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/haus-muerte/1(2).png",
+        "width": 1428,
+        "height": 2000,
+        "aspectRatio": 0.714,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/haus-muerte/1(3).png",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/haus-muerte/2(1).png",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/haus-muerte/1080x1080.png",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/haus-muerte/363321247_2582141998610398_277299225006861061_n.jpg",
+        "width": 2048,
+        "height": 1837,
+        "aspectRatio": 1.1149,
+        "orientation": "landscape",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/haus-muerte/395634526_165297243321768_1278200624996503936_n.png",
+        "width": 1640,
+        "height": 924,
+        "aspectRatio": 1.7749,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/haus-muerte/Botanical+Paradise-show+(Instagram+Post)+(1).png",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/haus-muerte/Copy+of+GOGO+NIGHT+POMEGRANTE+EVENT.png",
+        "width": 1545,
+        "height": 2000,
+        "aspectRatio": 0.7725,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/haus-muerte/Fairy+Party+Drag+Show+Poster+(6).png",
+        "width": 1728,
+        "height": 2304,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/haus-muerte/Insta-Bk.png",
+        "width": 1921,
+        "height": 1921,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/haus-muerte/Mermaid+&+Drag+Burlesque+show+(1).png",
+        "width": 1545,
+        "height": 2000,
+        "aspectRatio": 0.7725,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/haus-muerte/Self+Love+drag+&+burlesque+show.png",
+        "width": 1545,
+        "height": 2000,
+        "aspectRatio": 0.7725,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/haus-muerte/Self+Love+drag+&+burlesque+show+(Instagram+Post)+(1).png",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      }
+    ]
+  },
+  "illustrations": {
+    "cover": {
+      "src": "/portfolio/illustrations/fb+cover.png",
+      "width": 851,
+      "height": 315,
+      "aspectRatio": 2.7016,
+      "orientation": "landscape",
+      "ratioBucket": "ultrawide"
+    },
+    "thumb": {
+      "src": "/portfolio/illustrations/fatkitty-social+profile.jpg",
+      "width": 2048,
+      "height": 2048,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/illustrations/14550112_1216457795108685_58173021331914752_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/14597239_1893666197519544_2914766627578839040_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/15538426_1049930138470010_5741740820797587456_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/15625107_1318421188232884_5167236408917622784_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/15625549_747191695436130_8730945162965942272_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/15802034_794418544041541_6366959875796238336_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/15802188_1318430371513649_5260232492509560832_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/15803809_282523325484284_1247614469647892480_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/16123345_248368678936401_3247365695230443520_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/16229468_1303402053073611_3991708498567102464_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/16229495_286386115110992_4438169674676436992_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/17817726_1707195955963786_3934941679592669184_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/19367392_1591606854185370_239022154157391872_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/19380071_938862542920373_5760139051944378368_n(1).jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/19428758_1242511135859782_1016038843888959488_n.jpg",
+        "width": 617,
+        "height": 617,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/19428841_1396716887062207_7734838459138834432_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/33110477_2006209433028111_7660287151254274048_n.jpg",
+        "width": 640,
+        "height": 640,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/Artboard+1.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/Artboard+4.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/Artboard+7.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/Artboard+11.png",
+        "width": 2500,
+        "height": 2489,
+        "aspectRatio": 1.0044,
+        "orientation": "landscape",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/baby+baphomet.png",
+        "width": 2500,
+        "height": 2963,
+        "aspectRatio": 0.8437,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/illustrations/baked+treatsGB.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/fireball.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/JINGLE+BELLS.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/let+it+go+.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/let+it+snw.png",
+        "width": 2500,
+        "height": 2500,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/pride-tshirt.jpg",
+        "width": 1755,
+        "height": 2048,
+        "aspectRatio": 0.8569,
+        "orientation": "portrait",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/illustrations/unikitties.png",
+        "width": 1193,
+        "height": 1437,
+        "aspectRatio": 0.8302,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      }
+    ]
+  },
+  "iupui": {
+    "cover": {
+      "src": "/portfolio/iupui/Wayfinding-Display.png",
+      "width": 2500,
+      "height": 1875,
+      "aspectRatio": 1.3333,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/iupui/2(2).png",
+      "width": 800,
+      "height": 800,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/iupui/college-students-are-discussing-with-advisor-PXG9U8C.jpg",
+        "width": 2500,
+        "height": 1687,
+        "aspectRatio": 1.4819,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/laptop-on-the-desk-PQJYJGT.jpg",
+        "width": 2500,
+        "height": 1666,
+        "aspectRatio": 1.5006,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/Oteam-poster.jpg",
+        "width": 2500,
+        "height": 3745,
+        "aspectRatio": 0.6676,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_1.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_2.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_3.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_4.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_5.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_6.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_7.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/UTCS-Wayfinding-Approval+Document+-Wireframe-4168+-2_Page_8.jpg",
+        "width": 2500,
+        "height": 1618,
+        "aspectRatio": 1.5451,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/iupui/wayfinding-uxvsui.jpg",
+        "width": 2500,
+        "height": 1090,
+        "aspectRatio": 2.2936,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      }
+    ]
+  },
+  "rainbow-muerte-brand": {
+    "cover": {
+      "src": "/portfolio/rainbow-muerte-brand/1(4).png",
+      "width": 2240,
+      "height": 1260,
+      "aspectRatio": 1.7778,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/rainbow-muerte-brand/EYES-CULT.png",
+      "width": 2500,
+      "height": 3750,
+      "aspectRatio": 0.6667,
+      "orientation": "portrait",
+      "ratioBucket": "portrait"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/rainbow-muerte-brand/1(5).png",
+        "width": 2240,
+        "height": 1260,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6811.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6812.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6815.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6825.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6850.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6859.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6863.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6868.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6872.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6873.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6878.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6889.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6897.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6902.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6907.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6917.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6930.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6953.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6954.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6954(1).JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6961.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6962.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6962(1).JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6963.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      },
+      {
+        "src": "/portfolio/rainbow-muerte-brand/IMG_6967.JPG",
+        "width": 2500,
+        "height": 4451,
+        "aspectRatio": 0.5617,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      }
+    ]
+  },
+  "soco-harm-reduction-association": {
+    "cover": {
+      "src": "/portfolio/soco-harm-reduction-association/511169342_752913114082013_7518907690261583174_n+(1).jpg",
+      "width": 2048,
+      "height": 1536,
+      "aspectRatio": 1.3333,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/soco-harm-reduction-association/527579440_784421764264481_778451739853558061_n.jpg",
+      "width": 2048,
+      "height": 2048,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/soco-harm-reduction-association/===.png",
+        "width": 1024,
+        "height": 1024,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/===+(1).png",
+        "width": 1024,
+        "height": 1024,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/1.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/1DDED9F4-DA0C-4310-AA42-12C5A07B8ED8.JPG",
+        "width": 2500,
+        "height": 3333,
+        "aspectRatio": 0.7501,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/1DDED9F4-DA0C-4310-AA42-12C5A07B8ED8(1).JPG",
+        "width": 2500,
+        "height": 3333,
+        "aspectRatio": 0.7501,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/2.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/3.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/4.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/5.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/6.png",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/475897865_17866209603299361_5608502981661391243_n.jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/475897865_17866209603299361_5608502981661391243_n(1).jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/485081526_678166761556649_9179073599308406653_n.jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/485160663_678166781556647_5163290511029765343_n.jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/485751815_678167341556591_3866081288561794670_n.jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/486257468_678166861556639_666801524901433462_n.jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/486257468_678166861556639_666801524901433462_n+(1).jpg",
+        "width": 1080,
+        "height": 1080,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/511261135_752913144082010_2611212064652680122_n+(1).jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/511266938_752913150748676_3968593451122618217_n+(1).jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/511274174_752913100748681_8741400103127086040_n.jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/511310769_752913060748685_2497547500412363832_n+(1).jpg",
+        "width": 2048,
+        "height": 1536,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/514132285_752913174082007_5922083367798720884_n+(1).jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/520955463_770077935698864_674597110271296542_n.jpg",
+        "width": 414,
+        "height": 414,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/520955463_770077935698864_674597110271296542_n(1).jpg",
+        "width": 414,
+        "height": 414,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/528632824_784421850931139_8370128263238876206_n.jpg",
+        "width": 2048,
+        "height": 2048,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/528632824_784421850931139_8370128263238876206_n(1).jpg",
+        "width": 2048,
+        "height": 2048,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/528632824_784421850931139_8370128263238876206_n(2).jpg",
+        "width": 2048,
+        "height": 2048,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/528632824_784421850931139_8370128263238876206_n(3).jpg",
+        "width": 2048,
+        "height": 2048,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/528771177_784421827597808_3633993229678076573_n.jpg",
+        "width": 2048,
+        "height": 2048,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/528771177_784421827597808_3633993229678076573_n(1).jpg",
+        "width": 2048,
+        "height": 2048,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/539725696_803408379032486_6889753194779625290_n.jpg",
+        "width": 2048,
+        "height": 1536,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/539920787_803408459032478_6950337057694546620_n.jpg",
+        "width": 2048,
+        "height": 1536,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/542752010_809054971801160_5800035999217259730_n+(1).jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/542755731_809055035134487_747083716140127868_n+(1).jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/542822657_809054928467831_2801488437810945359_n.jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/543111740_809055551801102_3419188292391082052_n.jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/543375764_809055645134426_9027900988446100460_n.jpg",
+        "width": 2048,
+        "height": 1536,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/543375764_809055645134426_9027900988446100460_n(1).jpg",
+        "width": 2048,
+        "height": 1536,
+        "aspectRatio": 1.3333,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/543411098_809055541801103_3974162902956874215_n.jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/543513931_809055421801115_3667229110868702599_n+(1).jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/545184617_809054911801166_1001206075903279199_n.jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/545184617_809054911801166_1001206075903279199_n(1).jpg",
+        "width": 1536,
+        "height": 2048,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/545845113_122097271244994528_3877013175762169137_n.jpg",
+        "width": 1125,
+        "height": 1125,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/546049572_3262018237289434_632153753549307793_n.jpg",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/546049572_3262018237289434_632153753549307793_n(1).jpg",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/546049572_3262018237289434_632153753549307793_n(2).jpg",
+        "width": 1920,
+        "height": 1080,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/549208622_820184974021493_5384144446076726087_n.png",
+        "width": 1808,
+        "height": 669,
+        "aspectRatio": 2.7025,
+        "orientation": "landscape",
+        "ratioBucket": "ultrawide"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/557913225_835600865813237_7751893698779930077_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/558868012_835614319145225_8679167820889110549_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/559058654_835662782473712_4659802346991219967_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/559161422_841405155232808_1743412595097812442_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/Copy+of+SCHRA+ZOOM+MEETING+BACKGROUND.png",
+        "width": 1280,
+        "height": 720,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/Copy+of+SCHRA+ZOOM+MEETING+BACKGROUND+(1).png",
+        "width": 1280,
+        "height": 720,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/Copy+of+SCHRA+ZOOM+MEETING+BACKGROUND+(2).png",
+        "width": 1280,
+        "height": 720,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/image-asset.jpg",
+        "width": 2048,
+        "height": 2048,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/IMG_1244.jpg",
+        "width": 166,
+        "height": 222,
+        "aspectRatio": 0.7477,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/IMG_2028.jpg",
+        "width": 165,
+        "height": 220,
+        "aspectRatio": 0.75,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/soco-harm-reduction-association/Schra+social+media+feed.png",
+        "width": 1080,
+        "height": 1920,
+        "aspectRatio": 0.5625,
+        "orientation": "portrait",
+        "ratioBucket": "tall"
+      }
+    ]
+  },
+  "southern-colorado-fashion-show": {
+    "cover": {
+      "src": "/portfolio/southern-colorado-fashion-show/350810272_1041183186848282_1922471448173075871_n.jpg",
+      "width": 2048,
+      "height": 1365,
+      "aspectRatio": 1.5004,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/southern-colorado-fashion-show/352536607_2598587273613097_4570737926490402003_n.jpg",
+      "width": 2034,
+      "height": 2048,
+      "aspectRatio": 0.9932,
+      "orientation": "portrait",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/345204205_952554182601874_4141732095455510606_n.jpg",
+        "width": 1440,
+        "height": 1774,
+        "aspectRatio": 0.8117,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/345274774_912899870067053_7499694209626004192_n.jpg",
+        "width": 1440,
+        "height": 1440,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/345670377_3520683858254014_6298192245652787130_n.jpg",
+        "width": 1440,
+        "height": 1785,
+        "aspectRatio": 0.8067,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/350520895_906565600443320_2991000768566116332_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351012474_941291847163866_3569760497241522548_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351124658_1177136519632373_8566526844330228699_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351128014_558993599783254_8771579545401549385_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351134037_201328122395873_5299754786330844466_n.jpg",
+        "width": 1483,
+        "height": 2048,
+        "aspectRatio": 0.7241,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351476241_1494455691359084_2249182578417489702_n.jpg",
+        "width": 1657,
+        "height": 2048,
+        "aspectRatio": 0.8091,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351497622_1090505905243412_713299665367602526_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351532975_994027541754928_3097632161849031924_n.jpg",
+        "width": 1975,
+        "height": 2048,
+        "aspectRatio": 0.9644,
+        "orientation": "portrait",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/351801307_991216811882981_8598066685736315782_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352195137_2518635284955121_4407017860007980558_n.jpg",
+        "width": 1740,
+        "height": 2027,
+        "aspectRatio": 0.8584,
+        "orientation": "portrait",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352236518_918960125852193_7923439917497375101_n.jpg",
+        "width": 1678,
+        "height": 2048,
+        "aspectRatio": 0.8193,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352395393_1313002272633283_1153961123977375516_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352539914_281875580902655_2106829085902727001_n.jpg",
+        "width": 1544,
+        "height": 2048,
+        "aspectRatio": 0.7539,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352554978_1215604669141154_4010626569933023366_n.jpg",
+        "width": 1395,
+        "height": 2048,
+        "aspectRatio": 0.6812,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352562075_284644147325111_203566005238445405_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352726184_1528240784373560_7094801257660022700_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352774594_209838048591791_7712469753570567922_n.jpg",
+        "width": 2048,
+        "height": 1365,
+        "aspectRatio": 1.5004,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/southern-colorado-fashion-show/352820786_937854967486714_7690807305873700959_n.jpg",
+        "width": 1365,
+        "height": 2048,
+        "aspectRatio": 0.6665,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      }
+    ]
+  },
+  "sunstone-inclusivity-network": {
+    "cover": {
+      "src": "/portfolio/sunstone-inclusivity-network/daymode-mobile.png",
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.7778,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/sunstone-inclusivity-network/TDORJR6L4804.jpeg",
+      "width": 2067,
+      "height": 2067,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/572792521_122141421050906427_8794646315836228415_n+(1).jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/580505879_17850682071585538_1197119959960137148_n.jpg",
+        "width": 1440,
+        "height": 1918,
+        "aspectRatio": 0.7508,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/594066413_122147948660906427_4863784357573982155_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/595376284_122148137960906427_8859001548933106506_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/595384041_122148132464906427_5933939832400694236_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/595538729_122148132428906427_8496450124838392818_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/597729467_122149660928906427_7607663018060851768_n.jpg",
+        "width": 1080,
+        "height": 1350,
+        "aspectRatio": 0.8,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/sunstone-inclusivity-network/TDORJR6L4804.jpg",
+        "width": 2067,
+        "height": 2067,
+        "aspectRatio": 1,
+        "orientation": "square",
+        "ratioBucket": "square"
+      }
+    ]
+  },
+  "synergy": {
+    "cover": {
+      "src": "/portfolio/synergy/all-providers-mockup-synergy.png",
+      "width": 1920,
+      "height": 1440,
+      "aspectRatio": 1.3333,
+      "orientation": "landscape",
+      "ratioBucket": "landscape"
+    },
+    "thumb": {
+      "src": "/portfolio/synergy/synergy-achieve-fitness-ad.png",
+      "width": 1080,
+      "height": 1080,
+      "aspectRatio": 1,
+      "orientation": "square",
+      "ratioBucket": "square"
+    },
+    "gallery": [
+      {
+        "src": "/portfolio/synergy/business-card-synergys.png",
+        "width": 1440,
+        "height": 2160,
+        "aspectRatio": 0.6667,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/synergy/Copy+of+Pueblo+HealthCare+Entrepreneurs.gif",
+        "width": 656,
+        "height": 369,
+        "aspectRatio": 1.7778,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/synergy/EMAIL-MARKETING-go-synergy-2.png",
+        "width": 1920,
+        "height": 1280,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/synergy/EMAIL-MARKETING-go-synergy.png",
+        "width": 1920,
+        "height": 1280,
+        "aspectRatio": 1.5,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/synergy/Fall+Prevention-flyer-synergy.png",
+        "width": 1130,
+        "height": 849,
+        "aspectRatio": 1.331,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/synergy/grand-opening-poster-synergy.png",
+        "width": 1138,
+        "height": 752,
+        "aspectRatio": 1.5133,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/synergy/insurance-flyer-synergy.png",
+        "width": 1124,
+        "height": 797,
+        "aspectRatio": 1.4103,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/synergy/job-flyer-synergy.png",
+        "width": 1440,
+        "height": 1911,
+        "aspectRatio": 0.7535,
+        "orientation": "portrait",
+        "ratioBucket": "portrait"
+      },
+      {
+        "src": "/portfolio/synergy/massage-therapy-flyer-synergy.png",
+        "width": 1132,
+        "height": 851,
+        "aspectRatio": 1.3302,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      },
+      {
+        "src": "/portfolio/synergy/netwroking+event-flyer-synergy.png",
+        "width": 612,
+        "height": 717,
+        "aspectRatio": 0.8536,
+        "orientation": "portrait",
+        "ratioBucket": "square"
+      },
+      {
+        "src": "/portfolio/synergy/svd-postcards-synergy.png",
+        "width": 1120,
+        "height": 842,
+        "aspectRatio": 1.3302,
+        "orientation": "landscape",
+        "ratioBucket": "landscape"
+      }
+    ]
+  }
+}
